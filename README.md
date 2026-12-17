@@ -49,7 +49,7 @@ After testing, run partition beam search for the weight sets with the fewest wro
 
 ```bash
 python compare_retrained_checkpoints.py \
-  --run trained_model/final/correspondence-bim-v9_all_e200_s42_steps30_ckpt10 \
+  --run trained_model/final \
   --output figures \
   --partition-beam --minimum-only --normalized-only
 ```
